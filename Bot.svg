@@ -1,0 +1,17 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Body -->
+  <circle cx="60" cy="60" r="50" fill="#4CAF50" stroke="#2e7d32" stroke-width="4"></circle>
+  
+  <!-- Eyes -->
+  <circle cx="42" cy="50" r="8" fill="#fff"></circle>
+  <circle cx="78" cy="50" r="8" fill="#fff"></circle>
+  <circle cx="42" cy="50" r="4" fill="#000"></circle>
+  <circle cx="78" cy="50" r="4" fill="#000"></circle>
+  
+  <!-- Smile -->
+  <path d="M40 78 Q60 95 80 78" stroke="#000" stroke-width="3" fill="transparent" stroke-linecap="round"></path>
+  
+  <!-- Antenna -->
+  <line x1="60" y1="10" x2="60" y2="0" stroke="#2e7d32" stroke-width="4"></line>
+  <circle cx="60" cy="0" r="5" fill="#FFEB3B"></circle>
+</svg>

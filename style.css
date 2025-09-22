@@ -1,0 +1,118 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Baloo 2', cursive, Arial, sans-serif;
+  background: linear-gradient(135deg, #a8d5ba, #6b8e6d); /* soft green gradient */
+  color: #2b3a2b; /* dark green text for general readability */
+}
+
+/* ===== Header ===== */
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #3a6046; /* deep forest green */
+  color: #dbead7; /* light green text */
+  border-bottom: 3px solid #2b4733; /* darker accent */
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+/* ===== Main and Animal Cards ===== */
+main {
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.animal-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.animal-card {
+  background-color: #4f7a59; /* darker earthy green card for contrast */
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.animal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.25);
+}
+
+.animal-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.animal-card .animal-info {
+  padding: 1rem;
+}
+
+.animal-card .animal-info h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #f0ead6; /* light beige for contrast */
+}
+
+.animal-card .animal-info p {
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #e3e0cc; /* lighter beige for readability */
+}
+
+/* ===== Auto Bot Styles ===== */
+#autoBot {
+  position: fixed;
+  bottom: 20px;
+  right: 20px; /* bottom-right corner */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 150px;
+  z-index: 1000;
+}
+
+#botCharacter {
+  font-size: 3rem;
+  animation: float 2s infinite ease-in-out;
+  cursor: default;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+#botSpeech {
+  background-color: #4f7a59; /* same as cards for harmony */
+  border: 2px solid #2b4733; /* dark green accent */
+  border-radius: 15px;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  text-align: center;
+  min-height: 50px;
+  font-size: 0.9rem;
+  width: 150px;
+  word-wrap: break-word;
+  color: #f0ead6; /* light beige text for readability */
+}
